@@ -1,74 +1,40 @@
-<h1 align="center">Abderaouf Benabdsselem</h1>
+<h1 align="center">🌐 Networks · Security · Labs</h1>
 
-<p align="center">
-  <strong>Computer Networks & Systems</strong>
-  <br>
-  Networking · Linux · Cybersecurity · Automation
-</p>
+### 👋 Hi, I'm Abderaouf
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/abderaouf-benabdsselem-868390281/">LinkedIn</a>
-  ·
-  <a href="https://dev.to/abderaouf-b">Dev.to</a>
-  ·
-  <a href="https://github.com/abderaoufsec">GitHub</a>
-</p>
+Networking and cybersecurity student building hands-on labs to master how secure, reliable networks are designed and defended.
+Currently working toward **CCNA** and growing my skills in routing, switching, Linux and security fundamentals.
+Curious, practical, and always documenting what I learn.
+
+[💼 LinkedIn](YOUR_LINKEDIN_URL) · [🚀 Lab Projects](https://github.com/abderaoufsec/CCNA-PacketTracerlabs)
 
 ---
 
-### 👋 About
+### 🧰 Toolkit
 
-Master's student in **Computer Networks & Systems** with a background in Software Engineering.
+**🛰️ Networking**
+VLANs · Trunking · Inter-VLAN Routing · OSPF · STP · EtherChannel · ACLs · NAT/PAT · IPv4/IPv6
+Cisco IOS · Packet Tracer · Wireshark
 
-I build practical systems, network labs, automation tools, and software projects while going deeper into **infrastructure, security, and distributed systems**.
+**🔐 Security**
+Network hardening · Linux · Nmap · Ethical hacking basics
 
-```text
-Learn → Build → Break → Debug → Improve
-```
-
-### ⚙️ Focus
-
-* 🌐 Network Engineering & Security
-* 🐧 Linux & Systems
-* 🐍 Python & Automation
-* 🔐 Cybersecurity & Traffic Analysis
-* 🐳 Infrastructure & Docker
-* ⚡ Backend & Systems Development
-* 🤖 Applied AI
-
-### 🛠️ Stack
-
-`Python` `C` `C++` `Bash` `Linux` `Docker` `Git`
-
-`TCP/IP` `IPv4/IPv6` `VLAN` `STP` `OSPF` `ACL` `NAT` `DHCP` `DNS`
-
-`Wireshark` `Cisco Packet Tracer` `FastAPI` `React`
-
-`RAG` `FAISS` `Embeddings` `Ollama`
-
-### 🚀 Selected Work
-
-**[Networking Labs](https://github.com/abderaoufsec/Networking-Labs)**
-Practical networking, infrastructure and security experiments.
-
-**[CCNA Packet Tracer Labs](https://github.com/abderaoufsec/CCNA-PacketTracerlabs)**
-Routing, switching, VLANs, OSPF, ACLs, NAT and network services.
-
-**[CloudRAG](https://github.com/abderaoufsec/CloudRAG)**
-Local-first RAG application built with Python, FastAPI and React.
-
-**[myshell](https://github.com/abderaoufsec/myshell)**
-UNIX shell implementation in C++ focused on systems programming.
-
-**[Tavuno TV](https://github.com/abderaoufsec/Tavuno-TV)**
-A platform engineering project combining software, infrastructure and distributed services.
+**⚙️ Scripting**
+Python · Bash · Git & GitHub
 
 ---
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&center=true&vCenter=true&width=600&lines=Building+systems+that+actually+work.;Exploring+networks%2C+Linux+%26+security.;Learning+by+building+and+breaking.;Always+going+deeper.">
-</p>
+### 💡 Featured Project
 
-<p align="center">
-  <sub>Computer Networks & Systems · Software Engineering · Cybersecurity</sub>
-</p>
+🧩 **[CCNA Packet Tracer Labs](https://github.com/abderaoufsec/CCNA-PacketTracerlabs)**: hands-on labs covering core CCNA topics.
+
+---
+
+### 📚 Currently
+- 🎯 Preparing for CCNA
+- 🧪 Building and documenting new labs
+- 🐧 Practicing Linux and network security
+
+### 📫 Contact
+📍 Algeria 🇩🇿 · 💼 Open to learning, collaboration and internships
+✉️ YOUR_EMAIL_OR_LINKEDIN
