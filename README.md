@@ -1,40 +1,19 @@
-<h1 align="center">🌐 Networks · Security · Labs</h1>
+<h1 align="center">Abderaouf · Networking & Security</h1>
+<p align="center"><b>CCNA Learner · Network Labs · Cybersecurity 🇩🇿</b></p>
 
-### 👋 Hi, I'm Abderaouf
+<br />
 
-Networking and cybersecurity student building hands-on labs to master how secure, reliable networks are designed and defended.
-Currently working toward **CCNA** and growing my skills in routing, switching, Linux and security fundamentals.
-Curious, practical, and always documenting what I learn.
+Hands-on networking labs, security practice, and whatever I'm building this month.
+Poke around, and open an issue if something's broken.
 
-[💼 LinkedIn](YOUR_LINKEDIN_URL) · [🚀 Lab Projects](https://github.com/abderaoufsec/CCNA-PacketTracerlabs)
+<br />
 
----
+<p align="center">
+  <a href="https://github.com/abderaoufsec/CCNA-PacketTracerlabs"><img alt="CCNA Packet Tracer Labs" src="https://img.shields.io/badge/CCNA-Packet%20Tracer%20Labs-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" /></a>
+  <a href="https://github.com/abderaoufsec?tab=repositories"><img alt="All projects" src="https://img.shields.io/badge/All-Projects-24292F?style=for-the-badge&logo=github&logoColor=white" /></a>
+</p>
 
-### 🧰 Toolkit
-
-**🛰️ Networking**
-VLANs · Trunking · Inter-VLAN Routing · OSPF · STP · EtherChannel · ACLs · NAT/PAT · IPv4/IPv6
-Cisco IOS · Packet Tracer · Wireshark
-
-**🔐 Security**
-Network hardening · Linux · Nmap · Ethical hacking basics
-
-**⚙️ Scripting**
-Python · Bash · Git & GitHub
-
----
-
-### 💡 Featured Project
-
-🧩 **[CCNA Packet Tracer Labs](https://github.com/abderaoufsec/CCNA-PacketTracerlabs)**: hands-on labs covering core CCNA topics.
-
----
-
-### 📚 Currently
-- 🎯 Preparing for CCNA
-- 🧪 Building and documenting new labs
-- 🐧 Practicing Linux and network security
-
-### 📫 Contact
-📍 Algeria 🇩🇿 · 💼 Open to learning, collaboration and internships
-✉️ YOUR_EMAIL_OR_LINKEDIN
+<p align="center">
+  <a href="YOUR_LINKEDIN_URL"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:YOUR_EMAIL"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
