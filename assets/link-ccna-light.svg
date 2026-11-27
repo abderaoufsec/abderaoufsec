@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 120" width="560" height="120" role="img" aria-label="CCNA Labs: Packet Tracer labs, step by step">
+<style>.t{font-family:Segoe UI, Helvetica, Arial, sans-serif;fill:#0f2238} .s{font-family:Segoe UI, Helvetica, Arial, sans-serif;fill:#4b6480}
+.g{animation:g 3s ease-in-out infinite} @keyframes g{50%{opacity:.45}} @media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="558" height="118" rx="16" fill="#f6f9fc" stroke="#c3d4e4" stroke-width="2"/>
+<rect x="1" y="1" width="8" height="118" rx="4" fill="#0d9b84" class="g"/>
+<g transform="translate(40 36)" fill="none" stroke="#0d9b84" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="0" y="0" width="16" height="16" rx="3"/><rect x="34" y="0" width="16" height="16" rx="3"/><rect x="17" y="40" width="16" height="16" rx="3"/><path d="M16 8H34M8 16L22 40M42 16L28 40"/></g>
+<text x="112" y="56" class="t" font-size="26" font-weight="700">CCNA Labs</text>
+<text x="112" y="88" class="s" font-size="17">Packet Tracer labs, step by step</text>
+</svg>

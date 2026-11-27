@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="Abderaouf, CCNA learner, networking and security">
+<style>
+.t{font-family:Segoe UI, Helvetica, Arial, sans-serif;fill:#0f2238} .s{font-family:Consolas, Menlo, Courier New, monospace;fill:#4b6480}
+.cur{animation:blink 1s steps(1) infinite} @keyframes blink{50%{opacity:0}}
+.dash{stroke-dasharray:6 8;animation:flow 1.4s linear infinite} @keyframes flow{to{stroke-dashoffset:-14}}
+.pulse{animation:pulse 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center} @keyframes pulse{50%{transform:scale(1.25);opacity:.6}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect width="1200" height="240" rx="18" fill="#eef4f9"/>
+<g stroke="#c3d4e4" stroke-width="1" opacity=".6"><line x1="60" y1="0" x2="60" y2="240"/><line x1="120" y1="0" x2="120" y2="240"/><line x1="180" y1="0" x2="180" y2="240"/><line x1="240" y1="0" x2="240" y2="240"/><line x1="300" y1="0" x2="300" y2="240"/><line x1="360" y1="0" x2="360" y2="240"/><line x1="420" y1="0" x2="420" y2="240"/><line x1="480" y1="0" x2="480" y2="240"/><line x1="540" y1="0" x2="540" y2="240"/><line x1="600" y1="0" x2="600" y2="240"/><line x1="660" y1="0" x2="660" y2="240"/><line x1="720" y1="0" x2="720" y2="240"/><line x1="780" y1="0" x2="780" y2="240"/><line x1="840" y1="0" x2="840" y2="240"/><line x1="900" y1="0" x2="900" y2="240"/><line x1="960" y1="0" x2="960" y2="240"/><line x1="1020" y1="0" x2="1020" y2="240"/><line x1="1080" y1="0" x2="1080" y2="240"/><line x1="1140" y1="0" x2="1140" y2="240"/><line x1="0" y1="60" x2="1200" y2="60"/><line x1="0" y1="120" x2="1200" y2="120"/><line x1="0" y1="180" x2="1200" y2="180"/></g>
+<text x="64" y="112" class="t" font-size="64" font-weight="700">Abderaouf</text>
+<text x="66" y="156" class="t" font-size="24" opacity=".92">Networking &amp; Security</text>
+<text x="66" y="196" class="s" font-size="17">$ ccna --status <tspan fill="#0d9b84">in-progress</tspan><tspan class="cur" fill="#0d9b84"> ▌</tspan></text>
+<g fill="none" stroke="#0d9b84" stroke-width="2">
+ <path class="dash" d="M800 120 H900 M900 120 L980 60 M900 120 L980 180 M980 60 H1080 M980 180 H1080"/>
+</g>
+<g>
+ <circle cx="800" cy="120" r="16" fill="#e0ebf4" stroke="#0d9b84" stroke-width="2"/><circle class="pulse" cx="800" cy="120" r="5" fill="#0d9b84"/>
+ <rect x="884" y="104" width="32" height="32" rx="6" fill="#e0ebf4" stroke="#0d9b84" stroke-width="2"/>
+ <rect x="964" y="44" width="32" height="32" rx="6" fill="#e0ebf4" stroke="#0d9b84" stroke-width="2"/>
+ <rect x="964" y="164" width="32" height="32" rx="6" fill="#e0ebf4" stroke="#0d9b84" stroke-width="2"/>
+ <circle cx="1080" cy="60" r="10" fill="#e0ebf4" stroke="#0d9b84" stroke-width="2"/>
+ <circle cx="1080" cy="180" r="10" fill="#e0ebf4" stroke="#0d9b84" stroke-width="2"/>
+</g>
+<circle r="5" fill="#d97f00"><animateMotion dur="2.6s" repeatCount="indefinite" path="M800 120 H900 L980 60 H1080"/></circle>
+<circle r="5" fill="#d97f00"><animateMotion dur="2.6s" begin="1.3s" repeatCount="indefinite" path="M800 120 H900 L980 180 H1080"/></circle>
+</svg>
